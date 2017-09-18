@@ -14,7 +14,7 @@ Instructions
     * IOS Instructions link
 3. Disable Mobile Data to force phone to go through proxy.
 3. use a web browser to goto **http://squidtracks.ink**.  Click the **Download Certificate** link and install the certificate.  Name the certificate **SquidTracks**.  
-    * On Android, this should automatically pop up the install certificate dialog.  Name the certificate **SquidTracks**
+    * On Android when you click the link it should automatically pop up the install certificate dialog.  Name the certificate **SquidTracks**
     * IOS Instructions Link.
 4. Open splatnet on the official app.  SquidTracks should automatically log you in.
 5. remove proxy and cert.  
