@@ -8,8 +8,8 @@ Instructions
 1. Connect Computer and Phone to same network.
 2. Start SquidTracks
 3. Click **Login with Cookie**
-1. Click on the Start Proxy button.
-2. Change settings on phone to proxy though ip address and port listed on button. 
+1. Click on the **Start Proxy** button.
+2. Change settings on phone to proxy though the ip address and port listed on button. 
     * [Android Instructions](https://github.com/hymm/squid-tracks/wiki/Setting-the-Proxy-for-Android-%5Ben%5D)   
     * [IOS Instructions link](https://www.howtogeek.com/293676/how-to-configure-a-proxy-server-on-an-iphone-or-ipad/)
 3. Disable Mobile Data to force phone to go through proxy.
