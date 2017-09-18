@@ -7,7 +7,7 @@ I would also recommend that you or a friend review the relevant source code [her
 Instructions
 1. Connect Computer and Phone to same network.
 2. Start SquidTracks
-3. Click "Login with Cookie"
+3. Click **Login with Cookie**
 1. Click on the Start Proxy button.
 2. Change settings on phone to proxy though ip address and port listed on button. 
     * [Android Instructions](https://github.com/hymm/squid-tracks/wiki/Setting-the-Proxy-for-Android-%5Ben%5D)   
