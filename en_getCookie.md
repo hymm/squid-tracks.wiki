@@ -22,9 +22,9 @@ To get your cookie you will first be required to login to the official app throu
 
 Once you're logged in the proxy will stop.  You'll want to remove the proxy and certificate if you're running on your personal device.
 
-5. Remove proxy
+9. Remove proxy
     * Android Instructions.  
     * IOS Instructions
-5. Remove Certificate
+10. Remove Certificate
     * Android Instructions.  
     * IOS Instructions
