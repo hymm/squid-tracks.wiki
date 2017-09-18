@@ -10,7 +10,7 @@ Instructions
 3. Click "Login with Cookie"
 1. Click on the Start Proxy button.
 2. Change settings on phone to proxy though ip address and port listed on button. 
-    * Android Instructions link.  
+    * [Android Instructions](https://github.com/hymm/squid-tracks/wiki/Setting-the-Proxy-for-Android-%5Ben%5D)   
     * IOS Instructions link
 3. use a web browser to goto **http://squidtracks.ink**.  Click download. and install the cert.  Name the certificate squidTracks.  
     * On Android, this should automatically pop up the install certificate dialog.  Name the certificate **SquidTracks**
