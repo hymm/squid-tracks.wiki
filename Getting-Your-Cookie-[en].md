@@ -1,8 +1,8 @@
 This login method uses cookie hijacking to access the Splatnet 2 API.  These cookies expire within a few days and you will need repeat this method when it does.
 
-Warning: This method is potentially unsafe and can access all information that passes through your device.  It is recommended that you use an android emulator like [NOX](https://www.bignox.com/) to capture the cookie.  This will also work if you don't have a phone or can't get your computer and phone onto the same network.
+To get your cookie you will first be required to login to the official app through your phone.  If you don't have a phone or don't feel comfortable messing with your phone, I would install an android emulator like [NOX](https://www.bignox.com/).  Beware that some emulators are not compatible with the official app.
 
-I would also recommend that you or a friend review the relevant source code [here](https://github.com/hymm/squid-tracks/blob/mitm-get-cookie/public/main/mitm-read-cookie.js) to confirm that nothing malicious is going on.
+Warning: This method is potentially unsafe and can access all information that passes through your device.  If you're uncomfortable with this I recommend using an android emulator like the one listed above. I would also recommend that you or a friend review the relevant source code [here](https://github.com/hymm/squid-tracks/blob/mitm-get-cookie/public/main/mitm-read-cookie.js) to confirm that nothing malicious is going on.
 
 Instructions
 1. Connect Computer and Phone to same network.
