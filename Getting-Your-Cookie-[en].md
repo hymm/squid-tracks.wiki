@@ -5,8 +5,8 @@ To get your cookie you will first be required to login to the official app throu
 **Warning**: This method is potentially unsafe and can access all information that passes through your device.  If you're uncomfortable with this I recommend using an android emulator like the one listed above. I would also recommend that you or a friend review the relevant source code [here](https://github.com/hymm/squid-tracks/blob/mitm-get-cookie/public/main/mitm-read-cookie.js) to confirm that nothing malicious is going on.
 
 ### Instructions
-1. Connect Computer and Phone to same network.
-2. Start SquidTracks.  If you don't get the initial login page, go to **Settings** and click on **Logout**
+1. Connect **Computer** and **Phone** to same network.
+2. Start **SquidTracks**.  If you don't get the initial login page, go to **Settings** and click on **Logout**
 3. Click **Login with Cookie**
 1. Click **Start Proxy**
 2. Change settings on phone to proxy though the ip address and port listed on button. 
