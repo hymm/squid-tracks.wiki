@@ -19,6 +19,12 @@ To get your cookie you will first be required to login to the official app throu
     * On Android when you click the link it should automatically pop up the install certificate dialog.  Name the certificate **SquidTracks** [alternative instructions](https://support.google.com/nexus/answer/2844832?hl=en)
     * [IOS Instructions](https://support.securly.com/hc/en-us/articles/206978437-Deploying-Securly-SSL-certificates-manually-to-iOS)
 4. Open splatnet on the official app.  SquidTracks should automatically log you in.
-5. remove proxy and cert.  
+
+Once you're logged in the proxy will stop.  You'll want to remove the proxy and certificate if you're running on your personal device.
+
+5. Remove proxy
+    * Android Instructions.  
+    * IOS Instructions
+5. Remove Certificate
     * Android Instructions.  
     * IOS Instructions
