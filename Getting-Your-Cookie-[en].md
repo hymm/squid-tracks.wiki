@@ -16,4 +16,6 @@ Instructions
     * Android Instructions Link.  
     * IOS Instructions Link.
 4. Open splatnet on the official app.  SquidTracks should automatically log you in.
-5. remove proxy and cert.  Android Instructions.  IOS Instructions
+5. remove proxy and cert.  
+    * Android Instructions.  
+    * IOS Instructions
