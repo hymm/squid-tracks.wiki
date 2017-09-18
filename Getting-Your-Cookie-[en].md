@@ -12,8 +12,8 @@ Instructions
 2. Change settings on phone to proxy though ip address and port listed on button. 
     * Android Instructions link.  
     * IOS Instructions link
-3. use a web browser to goto **http://squidtracks.ink**.  Click download and install the cert.  Name the certificate squidTracks.  
-    * Android Instructions Link.  
+3. use a web browser to goto **http://squidtracks.ink**.  Click download. and install the cert.  Name the certificate squidTracks.  
+    * On Android, this should automatically pop up the install certificate dialog.  Name the certificate **SquidTracks**
     * IOS Instructions Link.
 4. Open splatnet on the official app.  SquidTracks should automatically log you in.
 5. remove proxy and cert.  
