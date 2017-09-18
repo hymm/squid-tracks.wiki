@@ -11,7 +11,7 @@ Instructions
 1. Click on the Start Proxy button.
 2. Change settings on phone to proxy though ip address and port listed on button. 
     * [Android Instructions](https://github.com/hymm/squid-tracks/wiki/Setting-the-Proxy-for-Android-%5Ben%5D)   
-    * IOS Instructions link
+    * [IOS Instructions link](https://www.howtogeek.com/293676/how-to-configure-a-proxy-server-on-an-iphone-or-ipad/)
 3. Disable Mobile Data to force phone to go through proxy.
 3. use a web browser to goto **http://squidtracks.ink**.  Click the **Download Certificate** link and install the certificate.  Name the certificate **SquidTracks**.  
     * On Android when you click the link it should automatically pop up the install certificate dialog.  Name the certificate **SquidTracks**
