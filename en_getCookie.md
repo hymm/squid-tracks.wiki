@@ -12,24 +12,29 @@ To get your cookie you will first be required to login to the official app throu
 3. Click **Login with Cookie**
 1. Click **Start Proxy**
 
+![Start Proxy](https://github.com/hymm/squid-tracks/blob/master/docs/en/img/login-cookie-1.PNG)
 
-2. Change settings on phone to proxy though the ip address and port listed on button. 
+5. Change settings on phone to proxy though the ip address and port listed on button. 
     * [Android Instructions](https://github.com/hymm/squid-tracks/wiki/Setting-the-Proxy-for-Android-%5Ben%5D)   
     * [IOS Instructions link](https://www.howtogeek.com/293676/how-to-configure-a-proxy-server-on-an-iphone-or-ipad/)
-3. Disable mobile data to force your device to use the proxy.
-3. Use a web browser on your mobile device and navigate to **http://squidtracks.ink**.  Click the **Download Certificate** link and install the certificate.  Name the certificate **SquidTracks**.  
+
+![Proxy Button](https://github.com/hymm/squid-tracks/blob/master/docs/en/img/login-cookie-2.PNG)
+
+6. Disable mobile data to force your device to use the proxy.
+7. Use a web browser on your mobile device and navigate to **http://squidtracks.ink**.  Click the **Download Certificate** link and install the certificate.  Name the certificate **SquidTracks**.  
     * On Android when you click the link it should automatically pop up the install certificate dialog.  Name the certificate **SquidTracks** [alternative instructions](https://support.google.com/nexus/answer/2844832?hl=en)
     * [IOS Instructions](https://support.securly.com/hc/en-us/articles/206978437-Deploying-Securly-SSL-certificates-manually-to-iOS)
 
 ![Download Certificate URL](https://github.com/hymm/squid-tracks/blob/master/docs/en/img/get-certificate.png)
 ![Install Certificate](https://github.com/hymm/squid-tracks/blob/master/docs/en/img/install-certificate.png)
+
 4. Open splatnet on the official app.  SquidTracks should automatically log you in.
 
 Once you're logged in the proxy will stop.  You'll want to remove the proxy and certificate if you're running on your personal device.
 
 9. Remove proxy
-    * Android Instructions.  
-    * IOS Instructions
+    * On Android, go back into the wifi settings and change **Manual** to **None**
+    * On IOS, go back into the wifi settings and change **Manual** to **Off**
 10. Remove Certificate
-    * Android Instructions.  
+    * On Android, Settings > Security & Location > Encryption & Credentials > Trusted Credentials > USER > NodeMITMProxyCA  >Remove
     * IOS Instructions
