@@ -38,3 +38,13 @@ Once you're logged in the proxy will stop.  You'll want to remove the proxy and 
 10. Remove Certificate
     * On Android, Settings > Security & Location > Encryption & Credentials > Trusted Credentials > USER > NodeMITMProxyCA  >Remove
     * IOS Instructions
+
+## Troubleshooting
+
+You might try another proxy like in these [instructions](https://github.com/frozenpandaman/splatnet2statink/wiki/mitmproxy-instructions). You'll need to copy and paste the iksm token manually.
+
+**If on Step 7 http://squidtracks.ink doesn't work**
+
+**If on Step 8 you get a connection error**
+
+**If on Step 8 when you log into splatnet, squidtracks doesn't autolog in.**
