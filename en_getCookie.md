@@ -12,21 +12,21 @@ To get your cookie you will first be required to login to the official app throu
 3. Click **Login with Cookie**
 1. Click **Start Proxy**
 
-    ![Start Proxy](https://github.com/hymm/squid-tracks/blob/master/docs/en/img/login-cookie-1.PNG)
+        ![Start Proxy](https://github.com/hymm/squid-tracks/blob/master/docs/en/img/login-cookie-1.PNG)
 
 5. Change settings on phone to proxy though the ip address and port listed on button. 
     * [Android Instructions](https://github.com/hymm/squid-tracks/wiki/Setting-the-Proxy-for-Android-%5Ben%5D)   
     * [IOS Instructions link](https://www.howtogeek.com/293676/how-to-configure-a-proxy-server-on-an-iphone-or-ipad/)
 
-    ![Proxy Button](https://github.com/hymm/squid-tracks/blob/master/docs/en/img/login-cookie-2.PNG)
+        ![Proxy Button](https://github.com/hymm/squid-tracks/blob/master/docs/en/img/login-cookie-2.PNG)
 
 6. Disable mobile data to force your device to use the proxy.
 7. Use a web browser on your mobile device and navigate to **http://squidtracks.ink**.  Click the **Download Certificate** link and install the certificate.  Name the certificate **SquidTracks**.  
     * On Android when you click the link it should automatically pop up the install certificate dialog.  Name the certificate **SquidTracks** [alternative instructions](https://support.google.com/nexus/answer/2844832?hl=en)
     * [IOS Instructions](https://support.securly.com/hc/en-us/articles/206978437-Deploying-Securly-SSL-certificates-manually-to-iOS)
 
-    ![Download Certificate URL](https://github.com/hymm/squid-tracks/blob/master/docs/en/img/get-certificate.png)
-    ![Install Certificate](https://github.com/hymm/squid-tracks/blob/master/docs/en/img/install-certificate.png)
+        ![Download Certificate URL](https://github.com/hymm/squid-tracks/blob/master/docs/en/img/get-certificate.png)
+        ![Install Certificate](https://github.com/hymm/squid-tracks/blob/master/docs/en/img/install-certificate.png)
 
 4. Open splatnet on the official app.  SquidTracks should automatically log you in.
 
