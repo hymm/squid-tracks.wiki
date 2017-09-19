@@ -1,1 +1,3 @@
 Helllpp....
+
+[English Instructions](https://github.com/hymm/squid-tracks/wiki/en_getCookie)
