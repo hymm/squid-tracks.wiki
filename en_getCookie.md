@@ -44,7 +44,13 @@ Once you're logged in the proxy will stop.  You'll want to remove the proxy and 
 You might try another proxy like in these [instructions](https://github.com/frozenpandaman/splatnet2statink/wiki/mitmproxy-instructions). You'll need to copy and paste the iksm token manually.
 
 **If on Step 7 http://squidtracks.ink doesn't work**
+1. Is the proxy running in squidtracks
+2. Try a different ip address listed in the pull down on the button
+3. Make sure your firewall is allowing port 8001 for squidtracks
 
-**If on Step 8 you get a connection error**
+**If on Step 8 you get a connection error in the official app**
+1. Did the certificate install correctly? Check in your device settings for the certificate. Try removing the certificate and repeating step 7.
+2. Is the proxy still running in squid tracks?
 
 **If on Step 8 when you log into splatnet, squidtracks doesn't autolog in.**
+1. Did you disable mobile data?
