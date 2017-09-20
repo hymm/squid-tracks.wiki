@@ -10,9 +10,9 @@ To get your cookie you will first be required to login to the official app throu
 1. Connect **Computer** and **Phone** to same network.
 2. Start **SquidTracks**.  If you don't get the initial login page, go to **Settings** and click on **Logout**
 3. Click **Login with Cookie**
-1. Click **Start Proxy**
+4. Click **Start Proxy**
 
-        ![Start Proxy](https://github.com/hymm/squid-tracks/blob/master/docs/en/img/login-cookie-1.PNG)
+    ![Start Proxy](https://github.com/hymm/squid-tracks/blob/master/docs/en/img/login-cookie-1.PNG)
 
 5. Change settings on phone to proxy though the ip address and port listed on button. 
     * [Android Instructions](https://github.com/hymm/squid-tracks/wiki/Setting-the-Proxy-for-Android-%5Ben%5D)   
